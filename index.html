@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Valli Paint Contractors - interior, exterior, new house and old house painting services. Material and labour included.">
+<title>Valli Paint Contractors | Professional Painting Services</title>
+<style>
+:root{--navy:#101d3a;--blue:#183c70;--gold:#e5b84d;--cream:#f7f5ef;--ink:#182235;--muted:#667085}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}.topbar{background:#0b1429;color:#e9edf5;padding:9px 6%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+header{background:rgba(255,255,255,.97);position:sticky;top:0;z-index:10;box-shadow:0 5px 24px #101d3a12}
+.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;color:var(--navy);letter-spacing:.5px}
+.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg,var(--gold),#fff0b9);display:grid;place-items:center;color:var(--navy);font-size:20px;font-weight:900}
+.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}
+nav{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:#b17e16}
+.btn{display:inline-block;background:var(--gold);color:#182235;padding:12px 20px;border-radius:999px;font-weight:800;box-shadow:0 8px 20px #e5b84d40}
+.btn-sm{padding:8px 14px;font-size:13px}
+.hero{background:linear-gradient(100deg,#0d1932f2,#163b6be8),radial-gradient(circle at 85% 20%,#e5b84d55,transparent 30%);color:white;padding:90px 24px 82px}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.05;margin:16px 0 20px;letter-spacing:-1.5px}
+.hero p{font-size:18px;color:#e0e7f2;max-width:640px}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:28px;backdrop-filter:blur(8px)}
+.hero-card .rate{font-size:46px;font-weight:900;color:var(--gold);line-height:1.1}
+.hero-card .rate small{font-size:14px;color:#e0e7f2}
+.hero-card hr{border:0;border-top:1px solid #ffffff30;margin:20px 0}
+.hero-card strong{font-size:18px}
+section{padding:76px 24px}.wrap{max-width:1180px;margin:auto}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+.section-head .eyebrow{color:#a97816}.section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:10px 0;color:var(--navy)}
+.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:27px;border:1px solid #e9edf3;border-radius:18px;background:white;box-shadow:0 12px 35px #12264a0a}
+.icon{width:48px;height:48px;border-radius:14px;background:#fff4d9;display:grid;place-items:center;font-size:23px;margin-bottom:15px}
+.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:14px}
+.gallery-section{background:#fcfbf7}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px}
+.photo-card{border-radius:16px;overflow:hidden;border:1px solid #e6e2d6;background:#fff;box-shadow:0 10px 25px #12264a08}
+.photo-card img{width:100%;height:220px;object-fit:cover;display:block}
+.photo-caption{padding:12px 14px;font-size:14px;font-weight:700;color:var(--navy)}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.video-card{border-radius:16px;overflow:hidden;border:1px solid #e6e2d6;background:#fff;box-shadow:0 10px 25px #12264a08}
+.video-frame{position:relative;padding-bottom:56.25%;height:0;background:#0d1932}
+.video-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.empty-media{text-align:center;color:var(--muted);padding:24px;border:1px dashed #cbd5e1;border-radius:14px;background:#fff}
+.rates{background:var(--cream)}
+.rate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:850px;margin:auto}
+.rate-box{background:white;border:1px solid #ece7d9;border-radius:22px;padding:30px;text-align:center;box-shadow:0 15px 35px #1a27400b}
+.rate-box.featured{border:2px solid var(--gold)}
+.rate-box h3{margin:0;color:var(--navy);font-size:22px}
+.price{font-size:52px;font-weight:900;color:#bd871b;margin:8px 0}.price span{font-size:15px;color:var(--muted);font-weight:700}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+.process{background:var(--navy);color:white}.process .section-head h2{color:white}.process .section-head p{color:#cbd5e1}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{border:1px solid #ffffff2b;border-radius:16px;padding:22px;background:#ffffff0b}
+.step b{color:var(--gold);font-size:13px;letter-spacing:2px}.step h3{margin:8px 0;color:white;font-size:18px}.step p{color:#cbd5e1;font-size:13px;margin:0}
+.contact{background:#f8f9fb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.contact-panel{background:var(--navy);color:white;border-radius:22px;padding:32px}.contact-panel h2{font-size:30px;margin-top:0}.contact-item{padding:13px 0;border-bottom:1px solid #ffffff25}.contact-item small{display:block;color:#cbd5e1}.contact-item a{font-size:20px;font-weight:800;color:var(--gold)}
+.form-panel{background:white;border-radius:22px;padding:30px;box-shadow:0 12px 35px #12264a0a}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9e0ea;border-radius:10px;font:inherit}textarea{min-height:80px;resize:vertical}button{border:0;cursor:pointer;font:inherit}
+footer{background:#091226;color:#cbd5e1;padding:24px;text-align:center;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;background:#168a52;color:white;padding:14px 18px;border-radius:999px;font-weight:800;box-shadow:0 8px 25px #0003;z-index:20}
+.admin-link{background:transparent;color:var(--navy);border:1px solid #d9e0ea;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer}
+.admin-panel{position:fixed;inset:0;background:#091226bb;z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
+.admin-panel.open{display:flex}
+.admin-box{background:#fff;border-radius:18px;padding:24px;width:min(700px,100%);max-height:92vh;overflow:auto;box-shadow:0 24px 70px #0004}
+.admin-box h2{margin:0 0 6px;color:var(--navy)}
+.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tab-btn{padding:8px 14px;border-radius:999px;background:#eef2f7;color:var(--navy);font-weight:700;font-size:13px}
+.tab-btn.active{background:var(--navy);color:#fff}
+.tab-pane{display:none}.tab-pane.active{display:block}
+.admin-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.admin-fields .full{grid-column:1 / -1}
+.admin-fields label{margin-top:10px}
+.admin-actions{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:20px;padding-top:14px;border-top:1px solid #e5e7eb}
+.admin-hint{font-size:12px;color:var(--muted)}
+.media-list{margin-top:14px;display:grid;gap:10px}
+.media-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid #e2e8f0;border-radius:10px;font-size:13px}
+.media-row img{width:54px;height:40px;object-fit:cover;border-radius:6px}
+.del-btn{background:#fee2e2;color:#991b1b;padding:6px 10px;border-radius:8px;font-weight:700;font-size:12px}
+@media(max-width:850px){.hero-inner,.contact-grid,.photo-grid,.video-grid,.admin-fields{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav{display:none}.hero{padding:65px 22px}}
+@media(max-width:520px){.grid,.rate-grid,.steps{grid-template-columns:1fr}.topbar{font-size:11px}.nav{padding:12px 18px}.hero-card .rate{font-size:40px}section{padding:58px 18px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>QUALITY PAINTING • CAREFUL FINISH • RELIABLE SERVICE</span><span>Call: <span id="topPhone1">93611 30112</span>&nbsp; | &nbsp;<span id="topPhone2">99650 44877</span></span></div>
+<header><div class="nav">
+  <a class="brand" href="#home"><span class="logo">VP</span><span>VALLI PAINTS<small>PAINT CONTRACTORS</small></span></a>
+  <nav><a href="#services">Services</a><a href="#gallery">Photos & Videos</a><a href="#rates">Rates</a><a href="#process">Work Process</a><a href="#contact">Contact</a></nav>
+  <div style="display:flex;gap:10px;align-items:center"><button class="admin-link" type="button" onclick="openAdmin()">Admin Login</button><a class="btn" href="tel:9361130112">Get a Quote</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+ <div><div class="eyebrow">Painting & finishing specialists</div>
+ <h1>Give Your Walls<br><span style="color:var(--gold)">A Fresh New Look.</span></h1>
+ <p>Painting solutions for new homes and old homes. Professional preparation, primer and finish coats — with material and labour included in the listed square-foot rates.</p>
+ <a class="btn" href="#contact">Request a Painting Quote</a></div>
+ <div class="hero-card"><div class="eyebrow">Starting rates</div><div class="rate">₹<span id="heroOldRate">12</span> <small>/ sq. ft.</small></div><strong>Old House Painting</strong><hr><div class="rate">₹<span id="heroNewRate">16</span> <small>/ sq. ft.</small></div><strong>New Building Painting</strong><hr><small>Material + labour included, as specified by the customer. Final estimate should be confirmed after site inspection.</small></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Painting Services</h2><p>Painting and wall-preparation services for residential properties.</p></div>
+<div class="grid" id="servicesGrid">
+ <article class="card"><div class="icon">🏠</div><h3>New House Painting</h3><p>Surface preparation, primer and finishing coats for new buildings.</p></article>
+ <article class="card"><div class="icon">🧱</div><h3>Old House Repainting</h3><p>Scraping and surface preparation to refresh old walls before repainting.</p></article>
+ <article class="card"><div class="icon">🖌️</div><h3>Interior Painting</h3><p>Interior wall painting with suitable putty, primer and finish coats.</p></article>
+ <article class="card"><div class="icon">🏢</div><h3>Exterior Painting</h3><p>Exterior painting using suitable exterior-grade primer and paint.</p></article>
+ <article class="card"><div class="icon">🛠️</div><h3>Crack & Wall Preparation</h3><p>Wall crack attention and surface preparation before painting, based on site condition.</p></article>
+ <article class="card"><div class="icon">✨</div><h3>Putty & Primer Work</h3><p>Putty application and primer coating as required for the selected finish.</p></article>
+</div></div></section>
+
+<section class="gallery-section" id="gallery"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Completed work</div><h2>Project Photos & Videos</h2><p>Recent wall finishing work, site progress photos, and video walkthroughs.</p></div>
+ <div class="photo-grid" id="photoGallery"></div>
+ <div class="video-grid" id="videoGallery"></div>
+</div></section>
+
+<section class="rates" id="rates"><div class="wrap"><div class="section-head"><div class="eyebrow">Clear square-foot pricing</div><h2>Painting Rates</h2><p>Rates shown below are based on the details supplied. Both include material and labour.</p></div>
+<div class="rate-grid">
+ <div class="rate-box"><h3>Old House Painting</h3><div class="price">₹<span id="oldRate">12</span> <span>/ sq. ft.</span></div><p>Material + Labour</p></div>
+ <div class="rate-box featured"><h3>New Building Painting</h3><div class="price">₹<span id="newRate">16</span> <span>/ sq. ft.</span></div><p>Material + Labour</p></div>
+</div><p class="note">Final price may need confirmation after checking wall condition, measurements, paint system and site requirements.</p>
+</div></section>
+
+<section class="process" id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Our work method</div><h2>Preparation to Perfect Finish</h2><p>Typical work sequence described by the contractor; exact materials and number of coats are confirmed for each site.</p></div>
+<div class="steps">
+ <div class="step"><b>01</b><h3>Scraping</h3><p>Remove loose and old paint from the surface.</p></div>
+ <div class="step"><b>02</b><h3>Sanding & Surface Prep</h3><p>Rub and prepare the wall for a smooth finish.</p></div>
+ <div class="step"><b>03</b><h3>Primer</h3><p>Apply suitable primer to the prepared surface.</p></div>
+ <div class="step"><b>04</b><h3>Finish Coats</h3><p>Apply two finish coats as specified for the job.</p></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's discuss your project</div><h2>Contact Valli Paint Contractors</h2><p>Call us to discuss your painting requirement and request a site estimate.</p></div>
+<div class="contact-grid">
+ <div class="contact-panel"><h2>Get in Touch</h2>
+  <div class="contact-item"><small>Phone / Call</small><a id="phone1" href="tel:9361130112">93611 30112</a></div>
+  <div class="contact-item"><small>Alternative Phone</small><a id="phone2" href="tel:9965044877">99650 44877</a></div>
+  <div class="contact-item"><small>WhatsApp</small><a href="https://wa.me/919361130112">Message us on WhatsApp</a></div>
+  <div class="contact-item"><small>Service Location</small><span id="locations">To be added after you share the service-area details.</span></div>
+  <div class="contact-item"><small>Email</small><span id="businessEmail">Email address to be added.</span></div>
+ </div>
+ <form class="form-panel" onsubmit="sendEnquiry(event)"><h3>Request a Call Back</h3>
+  <label for="name">Your Name</label><input id="name" required placeholder="Enter your name">
+  <label for="phone">Phone Number</label><input id="phone" required type="tel" placeholder="Enter your phone number">
+  <label for="type">Property Type</label><select id="type"><option>New Building</option><option>Old House</option><option>Interior Painting</option><option>Exterior Painting</option></select>
+  <label for="message">Project Details</label><textarea id="message" placeholder="Tell us about your painting work"></textarea>
+  <button class="btn" type="submit" style="margin-top:16px">Send Enquiry on WhatsApp</button>
+ </form>
+</div></div></section>
+</main>
+
+<footer>© 2026 Valli Paint Contractors. All rights reserved. <br>Website draft — service location, email, project photos and team details will be added after confirmation.</footer>
+<a class="float" href="https://wa.me/919361130112">WhatsApp Us</a>
+
+<div class="admin-panel" id="adminPanel" role="dialog" aria-modal="true">
+ <div class="admin-box">
+  <h2>Admin Dashboard</h2>
+  <p class="admin-hint" id="storageModeNote">Note: Edits and uploaded photos are saved in this browser. Connect Firebase/Supabase later if you want edits to sync across different phones and public visitors.</p>
+
+  <div class="admin-tabs">
+   <button class="tab-btn active" type="button" onclick="switchTab('detailsTab', this)">Details & Rates</button>
+   <button class="tab-btn" type="button" onclick="switchTab('photosTab', this)">Photos</button>
+   <button class="tab-btn" type="button" onclick="switchTab('videosTab', this)">YouTube Videos</button>
+   <button class="tab-btn" type="button" onclick="switchTab('securityTab', this)">Change PIN</button>
+  </div>
+
+  <div class="tab-pane active" id="detailsTab">
+   <div id="adminFields" class="admin-fields"></div>
+  </div>
+
+  <div class="tab-pane" id="photosTab">
+   <label for="photoFileInput">Upload Photo from Phone or Laptop</label>
+   <input id="photoFileInput" type="file" accept="image/*">
+   <label for="photoCaptionInput">Photo Title / Caption</label>
+   <input id="photoCaptionInput" type="text" placeholder="Example: Exterior finish in Trichy">
+   <button class="btn btn-sm" type="button" style="margin-top:12px" onclick="addPhoto()">+ Add Photo</button>
+   <div class="media-list" id="adminPhotoList"></div>
+  </div>
+
+  <div class="tab-pane" id="videosTab">
+   <label for="videoUrlInput">YouTube Video Link</label>
+   <input id="videoUrlInput" type="url" placeholder="https://www.youtube.com/watch?v=... or https://youtu.be/...">
+   <label for="videoTitleInput">Video Title</label>
+   <input id="videoTitleInput" type="text" placeholder="Example: Surface preparation & primer work">
+   <button class="btn btn-sm" type="button" style="margin-top:12px" onclick="addVideo()">+ Add YouTube Video</button>
+   <div class="media-list" id="adminVideoList"></div>
+  </div>
+
+  <div class="tab-pane" id="securityTab">
+   <label for="newPinInput">New Admin PIN (minimum 4 characters)</label>
+   <input id="newPinInput" type="password" placeholder="Enter new PIN">
+   <button class="btn btn-sm" type="button" style="margin-top:12px" onclick="updatePin()">Update PIN</button>
+  </div>
+
+  <div class="admin-actions">
+   <button class="del-btn" type="button" onclick="resetAllEdits()">Reset Defaults</button>
+   <div style="display:flex;gap:10px">
+    <button class="admin-link" type="button" onclick="closeAdmin()">Close</button>
+    <button class="btn" type="button" onclick="saveAdminDetails()">Save Details</button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<script>
+const fields=[
+ ['business','Business name','Valli Paint Contractors'],
+ ['phone1','Main phone','93611 30112'],
+ ['phone2','Alternative phone','99650 44877'],
+ ['oldRate','Old house rate (₹ / sq. ft.)','12'],
+ ['newRate','New building rate (₹ / sq. ft.)','16'],
+ ['location','Service location','To be added after you share the service-area details.'],
+ ['email','Business email','Email address to be added.'],
+ ['headline','Main headline','Give Your Walls A Fresh New Look.'],
+ ['intro','Introduction','Painting solutions for new homes and old homes. Professional preparation, primer and finish coats — with material and labour included in the listed square-foot rates.'],
+ ['services','Services (one per line)','New House Painting\nOld House Repainting\nInterior Painting\nExterior Painting\nCrack & Wall Preparation\nPutty & Primer Work']
+];
+
+const STORE_KEY='valliSiteDataV2';
+const PIN_KEY='valliAdminPinV2';
+
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function getSiteData(){
+ try{
+  const raw=JSON.parse(localStorage.getItem(STORE_KEY)||'{}');
+  return {
+   details: raw.details || {},
+   photos: Array.isArray(raw.photos) ? raw.photos : [],
+   videos: Array.isArray(raw.videos) ? raw.videos : []
+  };
+ }catch(e){
+  return {details:{},photos:[],videos:[]};
+ }
+}
+
+function saveSiteData(data){
+ localStorage.setItem(STORE_KEY,JSON.stringify(data));
+}
+
+function getYouTubeId(url){
+ if(!url) return null;
+ const regExp=/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/;
+ const match=url.trim().match(regExp);
+ return match ? match[1] : null;
+}
+
+function render(){
+ const data=getSiteData();
+ const d=data.details;
+ const val=(k)=> (d[k]!==undefined && d[k]!=='') ? d[k] : fields.find(x=>x[0]===k)[2];
+ const put=(sel,v)=>document.querySelectorAll(sel).forEach(e=>e.textContent=v);
+
+ put('.brand span:nth-child(2)',val('business'));
+ put('#topPhone1',val('phone1'));
+ put('#phone1',val('phone1'));
+ put('#topPhone2',val('phone2'));
+ put('#phone2',val('phone2'));
+ put('#oldRate',val('oldRate'));
+ put('#heroOldRate',val('oldRate'));
+ put('#newRate',val('newRate'));
+ put('#heroNewRate',val('newRate'));
+ put('#locations',val('location'));
+ put('#businessEmail',val('email'));
+ put('.hero p',val('intro'));
+
+ const hl=val('headline');
+ document.querySelector('.hero h1').innerHTML=esc(hl);
+
+ const p=val('phone1').replace(/\D/g,'');
+ if(p){
+  document.querySelector('#phone1').href='tel:'+p;
+  document.querySelector('.float').href='https://wa.me/91'+p;
+  document.querySelector('.contact-item a[href^="https://wa.me/"]').href='https://wa.me/91'+p;
+  document.querySelector('.nav .btn').href='tel:'+p;
+  document.querySelector('form').dataset.wa='91'+p;
+ }
+
+ const rawServices = (d.services!==undefined && d.services!=='') ? d.services : fields.find(x=>x[0]==='services')[2];
+ document.querySelector('#servicesGrid').innerHTML=rawServices.split('\n').map(s=>s.trim()).filter(Boolean).map((s,i)=>`<article class="card"><div class="icon">${['🏠','🧱','🖌️','🏢','🛠️','✨'][i%6]}</div><h3>${esc(s)}</h3><p>Professional painting service. Contact us for details and a site estimate.</p></article>`).join('');
+
+ const photoGallery=document.querySelector('#photoGallery');
+ if(data.photos.length){
+  photoGallery.innerHTML=data.photos.map(ph=>`<div class="photo-card"><img src="${ph.src}" alt="${esc(ph.caption||'Project photo')}"><div class="photo-caption">${esc(ph.caption||'Project Photo')}</div></div>`).join('');
+ }else{
+  photoGallery.innerHTML=`<div class="empty-media" style="grid-column:1/-1">No project photos uploaded yet. Use <strong>Admin Login → Photos</strong> to add work photos.</div>`;
+ }
+
+ const videoGallery=document.querySelector('#videoGallery');
+ if(data.videos.length){
+  videoGallery.innerHTML=data.videos.map(v=>`<div class="video-card"><div class="video-frame"><iframe src="https://www.youtube.com/embed/${esc(v.id)}" title="${esc(v.title||'YouTube video')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><div class="photo-caption">${esc(v.title||'Project Video')}</div></div>`).join('');
+ }else{
+  videoGallery.innerHTML=`<div class="empty-media" style="grid-column:1/-1">No YouTube videos added yet. Use <strong>Admin Login → YouTube Videos</strong> to paste a YouTube link.</div>`;
+ }
+}
+
+function switchTab(tabId,btn){
+ document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+ document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+ document.getElementById(tabId).classList.add('active');
+ if(btn) btn.classList.add('active');
+ renderAdminMediaLists();
+}
+
+function openAdmin(){
+ let pin=localStorage.getItem(PIN_KEY);
+ if(!pin){
+  pin=prompt('Create an Admin PIN (minimum 4 characters):');
+  if(!pin || pin.trim().length<4){alert('Please choose at least 4 characters.');return;}
+  localStorage.setItem(PIN_KEY,pin.trim());
+  alert('Admin PIN created.');
+ }else{
+  const entered=prompt('Enter Admin PIN:');
+  if(entered!==pin){alert('Incorrect PIN.');return;}
+ }
+ const d=getSiteData().details;
+ document.querySelector('#adminFields').innerHTML=fields.map(([k,l,f])=>{
+  const isArea=['services','intro'].includes(k);
+  const isFull=['services','intro','headline'].includes(k)?' class="full"':'';
+  const cur=d[k]!==undefined?d[k]:f;
+  return `<div${isFull}><label for="e-${k}">${l}</label>${isArea?`<textarea id="e-${k}">${esc(cur)}</textarea>`:`<input id="e-${k}" value="${esc(cur)}">`}</div>`;
+ }).join('');
+ renderAdminMediaLists();
+ document.querySelector('#adminPanel').classList.add('open');
+}
+
+function closeAdmin(){
+ document.querySelector('#adminPanel').classList.remove('open');
+}
+
+function saveAdminDetails(){
+ const data=getSiteData();
+ const d={};
+ for(const [k] of fields){
+  const el=document.querySelector('#e-'+k);
+  if(el) d[k]=el.value.trim();
+ }
+ data.details=d;
+ saveSiteData(data);
+ render();
+ alert('Website details updated.');
+}
+
+function addPhoto(){
+ const fileInput=document.getElementById('photoFileInput');
+ const capInput=document.getElementById('photoCaptionInput');
+ const file=fileInput.files && fileInput.files[0];
+ if(!file){alert('Please select a photo first.');return;}
+ if(file.size > 1500000){
+  alert('For fast browser storage, choose a photo under 1.5 MB (or connect online storage for large photos).');
+  return;
+ }
+ const reader=new FileReader();
+ reader.onload=function(ev){
+  const data=getSiteData();
+  data.photos.unshift({
+   id:Date.now(),
+   src:ev.target.result,
+   caption:(capInput.value||'Project Work Photo').trim()
+  });
+  saveSiteData(data);
+  fileInput.value='';
+  capInput.value='';
+  render();
+  renderAdminMediaLists();
+  alert('Photo added.');
+ };
+ reader.readAsDataURL(file);
+}
+
+function deletePhoto(id){
+ const data=getSiteData();
+ data.photos=data.photos.filter(p=>p.id!==id);
+ saveSiteData(data);
+ render();
+ renderAdminMediaLists();
+}
+
+function addVideo(){
+ const urlInput=document.getElementById('videoUrlInput');
+ const titleInput=document.getElementById('videoTitleInput');
+ const vid=getYouTubeId(urlInput.value);
+ if(!vid){alert('Please enter a valid YouTube link (youtube.com/watch?v=... or youtu.be/...).');return;}
+ const data=getSiteData();
+ data.videos.unshift({
+  id:vid,
+  title:(titleInput.value||'Painting Work Video').trim()
+ });
+ saveSiteData(data);
+ urlInput.value='';
+ titleInput.value='';
+ render();
+ renderAdminMediaLists();
+ alert('YouTube video added.');
+}
+
+function deleteVideo(idx){
+ const data=getSiteData();
+ data.videos.splice(idx,1);
+ saveSiteData(data);
+ render();
+ renderAdminMediaLists();
+}
+
+function renderAdminMediaLists(){
+ const data=getSiteData();
+ const pList=document.getElementById('adminPhotoList');
+ pList.innerHTML=data.photos.length ? data.photos.map(ph=>`<div class="media-row"><div style="display:flex;align-items:center;gap:10px"><img src="${ph.src}" alt=""><span>${esc(ph.caption)}</span></div><button class="del-btn" type="button" onclick="deletePhoto(${ph.id})">Delete</button></div>`).join('') : '<div class="admin-hint">No photos added yet.</div>';
+
+ const vList=document.getElementById('adminVideoList');
+ vList.innerHTML=data.videos.length ? data.videos.map((v,i)=>`<div class="media-row"><span><strong>${esc(v.title)}</strong> (${esc(v.id)})</span><button class="del-btn" type="button" onclick="deleteVideo(${i})">Delete</button></div>`).join('') : '<div class="admin-hint">No videos added yet.</div>';
+}
+
+function updatePin(){
+ const inp=document.getElementById('newPinInput');
+ const val=(inp.value||'').trim();
+ if(val.length<4){alert('PIN must be at least 4 characters.');return;}
+ localStorage.setItem(PIN_KEY,val);
+ inp.value='';
+ alert('Admin PIN updated.');
+}
+
+function resetAllEdits(){
+ if(!confirm('Reset all custom text, photos, and videos back to default?')) return;
+ localStorage.removeItem(STORE_KEY);
+ render();
+ renderAdminMediaLists();
+ openAdmin();
+}
+
+render();
+
+function sendEnquiry(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value;
+ const p=document.getElementById('phone').value;
+ const t=document.getElementById('type').value;
+ const m=document.getElementById('message').value;
+ const text=`Painting enquiry%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AProperty: ${encodeURIComponent(t)}%0ADetails: ${encodeURIComponent(m)}`;
+ window.open('https://wa.me/'+(document.querySelector('form').dataset.wa||'919361130112')+'?text='+text,'_blank');
+}
+</script>
+</body></html>
